@@ -13,8 +13,6 @@ public class ChatServer {
 
             while (true) {
                 Socket socket = serverSocket.accept();
-                System.out.println("Client connected");
-
                 ClientHandler handler = new ClientHandler(socket);
                 handler.start();
             }
